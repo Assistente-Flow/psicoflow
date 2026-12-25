@@ -2,6 +2,8 @@
 
 Sistema gratuito para psicólogos organizarem o consultório no próprio computador, sem hospedagem e sem mensalidade.
 
+Agenda, pacientes, prontuários, financeiro e WhatsApp em um só lugar, para sobrar mais tempo para o cuidado.
+
 ## Baixar
 
 **[Baixar o PsicoFlow para Windows](https://github.com/Assistente-Flow/psicoflow/releases/latest/download/PsicoFlow-Instalar.exe)**
@@ -11,11 +13,21 @@ Funciona no Windows 10 ou 11, de 64 bits.
 ## O que ele faz
 
 - **Agenda:** consultas, bloqueios, férias e feriados.
-- **Assistente no WhatsApp:** marca, confirma, remarca e envia lembretes, link da sala e pagamento.
-- **Pacientes e prontuários:** registros protegidos por senha.
+- **Assistente no WhatsApp:** marca, confirma, cancela, remarca e envia lembretes, link da sala e pagamento.
+- **Triagem simples:** o paciente escolhe marcar, cancelar, remarcar ou falar com a psicóloga. Paciente novo informa só nome, idade e motivo da consulta.
+- **Pacientes e prontuários:** cadastro, acompanhamento e registros protegidos por senha.
 - **Primeira consulta:** formulário e termo de atendimento pelo WhatsApp.
 - **Financeiro:** recebimentos, pacotes, mensalidades e lista de recibos a emitir.
+- **Documentos e relatórios:** arquivos organizados e visão da rotina do consultório.
 - **Cópias de segurança:** automáticas e protegidas.
+
+## Como funciona
+
+1. Organize pacientes e agenda no PsicoFlow.
+2. A assistente recebe o paciente no WhatsApp e faz a triagem e o agendamento.
+3. Você acompanha atendimento, prontuário e financeiro em um só lugar.
+
+Quando o paciente pede para falar com a psicóloga, a automação pausa e a conversa fica disponível para atendimento humano dentro do sistema.
 
 ## Como instalar
 
@@ -28,7 +40,7 @@ Para atualizar, instale a versão nova por cima. Os dados são mantidos.
 
 ## Privacidade
 
-Os dados dos pacientes ficam no computador do profissional, e o prontuário é criptografado. As mensagens trocadas com pacientes também passam pelo WhatsApp.
+Os dados dos pacientes ficam no computador do profissional, sem hospedagem. O prontuário é criptografado e protegido por senha. As mensagens trocadas com pacientes também passam pelo WhatsApp.
 
 ## Importante
 
