@@ -1,37 +1,35 @@
-# PsicoFlow
+PsicoFlow
+Gestão psicológica em um só lugar.
+O PsicoFlow foi criado para organizar a rotina do consultório e devolver tempo para o que realmente importa: o cuidado com o paciente.
+Em uma única plataforma, o psicólogo gerencia agenda, pacientes, acompanhamento, prontuários, documentos, financeiro e relatórios, sem espalhar informações em planilhas, cadernos e conversas perdidas.
+O que o PsicoFlow faz
+Minha mesa — visão rápida da rotina do consultório.
+Agenda — organização das sessões e dos horários de atendimento.
+Pacientes — cadastro e informações de cada paciente.
+Acompanhamento — evolução e continuidade do cuidado.
+Prontuários — registros clínicos organizados por paciente.
+Atendimento — conversas do WhatsApp conectado, dentro do sistema.
+Assistente virtual — triagem automática no WhatsApp.
+Jornada do paciente — caminho do paciente dentro do consultório.
+Conexões — integrações e canais conectados.
+Financeiro — controle financeiro do consultório.
+Documentos — arquivos e documentos organizados.
+Relatórios — visão consolidada da operação.
+Configurações — ajustes do sistema e da assistente.
+Assistente virtual no WhatsApp
+A assistente faz a triagem de forma simples, acolhedora e sem burocracia. O paciente escolhe:
+Marcar consulta
+Cancelar consulta
+Remarcar consulta
+Falar com a psicóloga
+Paciente novo faz um cadastro básico, informando apenas nome, idade e motivo da consulta. O motivo é escolhido em uma lista editável pelo psicólogo, com os temas que ele atende.
+Quando o paciente pede para falar com a psicóloga, a automação pausa e a conversa fica disponível para atendimento humano dentro do PsicoFlow.
+Como funciona
+Organize pacientes e agenda no PsicoFlow.
+Receba os pacientes pelo WhatsApp, com a assistente fazendo a triagem e o agendamento.
+Acompanhe atendimento, prontuário e financeiro em um só lugar.
+Para quem é
+Psicólogos e consultórios de psicologia que querem sair das planilhas e das conversas espalhadas, organizar a rotina e dedicar mais tempo ao cuidado com o paciente.
+Status
 
-Sistema gratuito para psicólogos organizarem o consultório no próprio computador, sem hospedagem e sem mensalidade.
-
-## Baixar
-
-**[Baixar o PsicoFlow para Windows](https://github.com/Assistente-Flow/psicoflow/releases/latest/download/PsicoFlow-Instalar.exe)**
-
-Funciona no Windows 10 ou 11, de 64 bits.
-
-## O que ele faz
-
-- **Agenda:** consultas, bloqueios, férias e feriados.
-- **Assistente no WhatsApp:** marca, confirma, remarca e envia lembretes, link da sala e pagamento.
-- **Pacientes e prontuários:** registros protegidos por senha.
-- **Primeira consulta:** formulário e termo de atendimento pelo WhatsApp.
-- **Financeiro:** recebimentos, pacotes, mensalidades e lista de recibos a emitir.
-- **Cópias de segurança:** automáticas e protegidas.
-
-## Como instalar
-
-1. Baixe o arquivo e dê dois cliques nele.
-2. Se aparecer "O Windows protegeu o computador", clique em **Mais informações > Executar assim mesmo**. O aviso aparece porque o programa ainda não tem assinatura digital.
-3. Clique em **Instalar** e, no fim, em **Concluir**.
-4. Crie sua senha e guarde o código de recuperação fora do computador.
-
-Para atualizar, instale a versão nova por cima. Os dados são mantidos.
-
-## Privacidade
-
-Os dados dos pacientes ficam no computador do profissional, e o prontuário é criptografado. As mensagens trocadas com pacientes também passam pelo WhatsApp.
-
-## Importante
-
-- Versão de avaliação. Teste com dados fictícios antes de usar com pacientes reais.
-- A assistente é só administrativa. Não faz diagnóstico, não substitui o psicólogo e não atende urgências.
-- Em caso de emergência, ligue para o SAMU, 192, ou para o CVV, 188.
+PsicoFlow. Sua gestão psicológica, simples e completa.
