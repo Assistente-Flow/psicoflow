@@ -1,5 +1,3 @@
-# psicoflow
-
 # PsicoFlow
 
 Sistema gratuito para psicólogos organizarem o consultório no próprio computador, sem hospedagem e sem mensalidade.
